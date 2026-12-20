@@ -1,0 +1,26 @@
+# Python / Virtual Environments
+.venv/
+venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Node / Next.js
+client/node_modules/
+client/.next/
+client/out/
+
+# Environment & Local Runtime State
+.env
+**/.env
+!.env.example
+!**/.env.example
+server/instance/local_db.json
+server/static/uploads/
+!server/static/uploads/.gitkeep
+server/static/videos/WhatsApp_Video_*
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
